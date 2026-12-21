@@ -1,0 +1,10 @@
+[VALIDATE_11]
+###Rule
+exact-match
+
+###Question
+What event occurs when "a message is posted to a channel"?
+
+###Match
+@stored-in-ims
+[VALIDATE_11]

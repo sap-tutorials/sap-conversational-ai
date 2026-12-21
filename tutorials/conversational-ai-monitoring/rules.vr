@@ -1,0 +1,16 @@
+
+[VALIDATE_8]
+###Rule
+multiple-choice
+
+###Question
+What can the Usage Metrics show you?
+
+###Match
+@stored-in-ims
+[ ] How often the fallback skill was used?
+[ ] Which is the most popular intent?
+[ ] Which skill is executed the most?
+[ ] Which 2 intents are most often confused with each other?
+[ ] Which intents are detected but with low confidence?
+[VALIDATE_8]

@@ -1,0 +1,16 @@
+
+[VALIDATE_11]
+###Rule
+multiple-choice
+
+###Question
+What can you do with the Web Client APIs and Bridge APIs?
+###Match
+@stored-in-ims
+[ ] Send a message
+[ ] Intercept a message
+[ ] Create intents
+[ ] Open the chatbot
+[ ] Define skills
+[ ] Set a theme and CSS styles
+[VALIDATE_11]

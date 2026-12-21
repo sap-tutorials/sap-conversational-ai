@@ -1,0 +1,16 @@
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+Which of the following tasks does the SAP Conversational AI speech-to-text feature handle?
+
+###Match
+@stored-in-ims
+[ ] Transcribing the speech into text
+[ ] Recording the user's voice
+[ ] Displaying interim results
+[ ] Displaying final results as utterance in the conversation
+[ ] Showing a microphone and capturing when the user clicks it
+[VALIDATE_7]

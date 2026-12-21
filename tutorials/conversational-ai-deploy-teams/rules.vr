@@ -1,0 +1,16 @@
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+Within the Microsoft Azure Bot resource, which of the following do you set?
+
+###Match
+@stored-in-ims
+[ ] App ID
+[ ] Messaging endpoint
+[ ] Client secret
+[ ] Channels
+[ ] Subscription
+[VALIDATE_7]

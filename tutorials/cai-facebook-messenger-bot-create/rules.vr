@@ -1,0 +1,14 @@
+
+[VALIDATE_10]
+###Rule
+multiple-choice
+
+###Question
+Which of the following do you require to create your Facebook Messenger bot?
+
+###Match
+@stored-in-ims
+[ ] A Facebook page
+[ ] An access token
+[ ] An app secret
+[VALIDATE_10]

@@ -1,0 +1,11 @@
+
+[VALIDATE_8]
+###Rule
+exact-match
+
+###Question
+What is the name of the header that contains your request token, and indicates which chatbot to query.
+
+###Match
+@stored-in-ims
+[VALIDATE_8]

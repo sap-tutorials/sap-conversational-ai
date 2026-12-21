@@ -1,0 +1,28 @@
+[VALIDATE_11]
+###Rule
+single-choice
+
+###Question
+Which is the proper way to pluralize a dynamic sentence using Scripting Syntax?
+
+###Match
+@stored-in-ims
+[ ] {{pluralize memory.materialName quantity=5 quantity=false}}
+[ ] {{memory.materialName pluralize quantity=5}}
+[ ] {{pluralize memory.materialName quantity=5}}
+[VALIDATE_11]
+
+[VALIDATE_12]
+###Rule
+multiple-choice
+
+###Question
+Select some of the message types you can set up using custom messages
+###Match
+@stored-in-ims
+[ ] Card
+[ ] Buttons
+[ ] Quick Answers
+[ ] Carousel
+[ ] Catalog
+[VALIDATE_12]
