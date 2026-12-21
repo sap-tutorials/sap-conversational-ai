@@ -1,0 +1,56 @@
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What are the main stages for handling a user's utterance (select 2)?
+
+###Match
+@stored-in-ims
+[ ] Determine the channel to which the response should go
+[ ] Determine the user's intents and the entities in the utterance
+[ ] Determine is the skill stack is full
+[ ] Determine user's permissions
+[ ] Determine the skill to trigger
+[ ] Determine where the request came from
+[VALIDATE_1]
+
+
+
+
+
+[VALIDATE_8]
+###Rule
+multiple-choice
+
+###Question
+What are the tools to help you check, while building you chatbot, if it is working properly?
+
+###Match
+@stored-in-ims
+[ ] Build and Collect tabs
+[ ] Environment and Versions screens
+[ ] Test panel, Chat Preview, and Debug panel
+[ ] Train tab and Intents and Entities screen
+[ ] Trigger and Actions tab
+[VALIDATE_8]
+
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+When is a skill placed on the top of the stack (select 2)?
+
+###Match
+@stored-in-ims
+[ ] When it executes a fallback action.
+[ ] When it is the single skill that is triggered by the utterance.
+[ ] When it is first created.
+[ ] When it is executed.
+[ ] When its actions are executed.
+[ ] When a Go To action to the skill is executed.
+[VALIDATE_4]

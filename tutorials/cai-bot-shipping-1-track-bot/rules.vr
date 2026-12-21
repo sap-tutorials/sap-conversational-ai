@@ -1,0 +1,10 @@
+[VALIDATE_9]
+###Rule
+exact-match
+
+###Question
+Click into the @track-parcel intent, and type in the first expression.
+
+###Match
+@stored-in-ims
+[VALIDATE_9]

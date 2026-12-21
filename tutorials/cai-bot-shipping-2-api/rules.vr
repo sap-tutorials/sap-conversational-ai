@@ -1,0 +1,10 @@
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+The API to retrieve package information is retrieved if which intent `is-present`? Write it as it appears in the Actions subtab.
+
+###Match
+@stored-in-ims
+[VALIDATE_3]

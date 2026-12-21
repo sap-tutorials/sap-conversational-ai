@@ -1,0 +1,28 @@
+
+[VALIDATE_11]
+###Rule
+single-choice
+
+###Question
+What does an intent represent?
+
+###Match
+@stored-in-ims
+[ ] What the bot intends to do if triggered
+[ ] What the user intends to express when entering text in the chat
+[ ] What the developer intends to accomplish with his bot
+[ ] What SAP intends to announce at SAP TechEd this year
+[VALIDATE_11]
+
+
+
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+In which step do I define the actions the bot will take?
+
+###Match
+@stored-in-ims
+[VALIDATE_3]

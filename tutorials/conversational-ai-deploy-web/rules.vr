@@ -1,0 +1,10 @@
+[VALIDATE_5]
+###Rule
+exact-match
+
+###Question
+By default, SAP Conversational AI saves the user's chat for how many hours? Check the Webchat settings.
+
+###Match
+@stored-in-ims
+[VALIDATE_5]

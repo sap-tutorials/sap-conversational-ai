@@ -1,0 +1,16 @@
+
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+What is the difference between consuming an API and calling a webhook?
+
+###Match
+@stored-in-ims
+[ ] A webhook is always called using the POST method, while an API is always called using the GET method.
+[ ] A webhook is automatically sent the conversation JSON in POST requests.
+[ ] A webhook must return JSON that conforms to the SAP Conversational UI protocol.
+[ ] The base URL of only webhooks in the project can be defined in the chatbot Settings.
+[VALIDATE_7]

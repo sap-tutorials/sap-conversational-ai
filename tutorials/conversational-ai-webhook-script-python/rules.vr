@@ -1,0 +1,11 @@
+
+[VALIDATE_8]
+###Rule
+exact-match
+
+###Question
+What is the name of the field you created in the chatbot memory to keep track of how many times the user called the webhook?
+
+###Match
+@stored-in-ims
+[VALIDATE_8]

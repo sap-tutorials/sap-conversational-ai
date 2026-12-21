@@ -1,0 +1,16 @@
+
+[VALIDATE_10]
+###Rule
+multiple-choice
+
+###Question
+Which of the following are true?
+
+###Match
+@stored-in-ims
+[ ] An environment can be assigned many versions.
+[ ] An environment can be assigned only one version.
+[ ] A new bot automatically has one version (v1) and one environment (Development).
+[ ] A channel can be assigned only one environment.
+[ ] A version can be assigned to only one environment.
+[VALIDATE_10]

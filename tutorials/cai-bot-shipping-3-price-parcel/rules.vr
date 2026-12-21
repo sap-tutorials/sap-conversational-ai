@@ -1,0 +1,15 @@
+
+[VALIDATE_8]
+###Rule
+multiple-choice
+
+###Question
+In a skill, what actions can you take?
+
+###Match
+@stored-in-ims
+[ ] Send message if requirement is missing
+[ ] Call webhook
+[ ] Send Quick Replies message
+[ ] Update the memory
+[VALIDATE_8]

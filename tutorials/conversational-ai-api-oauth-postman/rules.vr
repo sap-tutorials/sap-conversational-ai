@@ -1,0 +1,17 @@
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+Which of the following do you need to enter in the Postman environment?
+
+###Match
+@stored-in-ims
+[ ] Request body
+[ ] Request URL
+[ ] Request token
+[ ] Client ID
+[ ] X-Token header
+[ ] Secret
+[VALIDATE_7]
